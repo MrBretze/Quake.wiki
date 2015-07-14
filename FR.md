@@ -1,1 +1,0 @@
-Visiter le wiki en français !
